@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>견적 문의 · (주)에이디이앤씨</title>
+<meta name="description" content="LG전자 시스템에어컨 인증점 (주)에이디이앤씨 견적 문의 신청서">
+<meta property="og:title" content="견적 문의 · (주)에이디이앤씨">
+<meta property="og:description" content="현장 정보를 남겨 주시면 네이버 톡톡으로 견적 상담을 이어 드립니다.">
+<meta name="referrer" content="no-referrer">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--navy:#243A70;--wine:#A50034;--bg:#F4F5F7;--line:#DDE1E8;--txt:#1F2430;--sub:#667085;--kk:#FEE500;--nv:#03C75A}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--txt);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;-webkit-text-size-adjust:100%}
+button,input,textarea{font:inherit;color:inherit}
+.hide{display:none!important}
+header{background:var(--navy);color:#fff;padding:18px 18px 16px}
+.hin{max-width:560px;margin:0 auto;display:flex;align-items:flex-end;gap:10px}
+header small{display:block;font-size:12px;color:#C9D2E8}
+header h1{margin:3px 0 0;font-size:22px;letter-spacing:-.3px}
+.blog{margin-left:auto;background:rgba(255,255,255,.14);color:#fff;text-decoration:none;font-weight:700;font-size:13px;border-radius:9px;padding:8px 11px;white-space:nowrap}
+main{max-width:560px;margin:0 auto;padding:12px 12px 40px}
+.card{background:#fff;border-radius:14px;padding:16px;margin-bottom:10px;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+.lbl{font-size:14px;font-weight:800;color:var(--navy);margin-bottom:10px;display:flex;align-items:center;gap:7px}
+.lbl small{color:var(--sub);font-weight:500;font-size:12.5px}
+.num{width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{flex:1;border:none;background:#fff;padding:12px 6px;font-weight:700;color:var(--sub);cursor:pointer;font-size:14.5px}
+.seg button.on{background:var(--navy);color:#fff}
+.f{margin-top:10px}
+.f:first-child{margin-top:0}
+.f label{display:block;font-size:13px;font-weight:700;color:#344054;margin-bottom:6px}
+.f label em{font-style:normal;color:var(--wine);margin-left:2px}
+.f label small{font-weight:500;color:var(--sub);margin-left:4px}
+.in{width:100%;border:1px solid var(--line);border-radius:9px;background:#fff;padding:11px 12px;font-size:16px;outline:none}
+.in:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(36,58,112,.12)}
+.in[readonly]{background:#F8F9FB;cursor:pointer}
+textarea.in{height:76px;resize:none;font-size:15px}
+.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}
+.btn2{flex:none;border:1.5px solid var(--navy);color:var(--navy);background:#fff;border-radius:9px;padding:10px 12px;font-weight:700;font-size:14px;white-space:nowrap;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:8px 12px;font-size:14px;font-weight:600;color:#475467;cursor:pointer}
+.chip.on{border-color:var(--navy);background:#F3F6FC;color:var(--navy)}
+.hint{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.55}
+.open{border-left:3px solid var(--navy);padding-left:10px;margin-top:12px}
+.photos{display:flex;gap:8px;flex-wrap:wrap}
+.ph{width:84px;height:84px;border-radius:10px;border:1.5px dashed #B8C0D0;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:12px;color:var(--sub);gap:2px;cursor:pointer;position:relative;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .x{position:absolute;top:4px;right:4px;background:rgba(0,0,0,.55);color:#fff;border:none;border-radius:50%;width:22px;height:22px;font-size:12px;cursor:pointer}
+.ph.busy::after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.6)}
+.consent{background:#F8F9FB;border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:12.5px;line-height:1.7;color:#475467}
+.consent b{color:#344054}
+.agree{display:flex;align-items:center;gap:9px;font-size:14px;font-weight:700;margin-top:10px;cursor:pointer}
+.agree input{width:20px;height:20px;accent-color:var(--wine);margin:0}
+.go{width:100%;border:none;background:var(--wine);color:#fff;font-weight:800;border-radius:12px;padding:15px;font-size:16px;cursor:pointer;margin:6px 0 4px}
+.err{color:var(--wine);font-size:13.5px;text-align:center;min-height:18px;line-height:1.5;margin-top:4px}
+.trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.center{text-align:center;padding:8px 6px 2px}
+.ico{width:64px;height:64px;border-radius:50%;margin:6px auto 12px;display:flex;align-items:center;justify-content:center}
+.center h2{margin:0;font-size:20px;letter-spacing:-.3px}
+.center p{font-size:14.5px;line-height:1.7;color:#475467;margin:10px 0 0}
+.center p b{color:#1F2430}
+.tips{font-size:13.5px;line-height:1.8;color:#344054;margin:0;padding-left:18px}
+.note{font-size:13.5px;line-height:1.65;color:#475467;margin:0 0 10px}
+.kk{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:none;background:var(--kk);color:#191919;font-weight:800;border-radius:12px;padding:15px;font-size:16px;cursor:pointer;text-decoration:none}
+.nv{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:none;background:var(--nv);color:#fff;font-weight:800;border-radius:12px;padding:15px;font-size:16px;cursor:pointer;text-decoration:none}
+.vbox{display:flex;align-items:center;gap:10px;border:1.5px dashed #B8C0D0;border-radius:10px;padding:12px;background:#fff;cursor:pointer;font-size:14px;color:#475467}
+.vbox b{color:#1F2430}
+.vbox .x{margin-left:auto;border:none;background:#F2F4F7;border-radius:8px;padding:6px 10px;font-size:12.5px;cursor:pointer}
+.bar{height:8px;background:#E4E7EC;border-radius:99px;overflow:hidden;width:220px;max-width:70vw}
+.bar i{display:block;height:100%;width:0;background:var(--navy);transition:width .2s}
+.ghost{display:block;width:100%;border:1.5px solid var(--line);background:#fff;border-radius:12px;padding:13px;font-size:15px;font-weight:700;color:var(--navy);margin-top:8px;cursor:pointer;text-align:center;text-decoration:none}
+.lg{display:flex;gap:8px}
+.lg a{flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px;text-align:center;text-decoration:none;color:#1F2430}
+.lg small{display:block;font-size:12px;color:var(--sub)}
+.lg b{font-size:18px;letter-spacing:.3px}
+.sec{font-size:13px;font-weight:800;color:var(--navy);margin:16px 2px 8px}
+.rc{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(16,24,40,.08)}
+.rc .top{background:var(--navy);color:#fff;padding:16px;text-align:center}
+.rc .top small{color:#C9D2E8;font-size:12px}
+.rc .no{font-size:28px;font-weight:800;letter-spacing:.5px;margin-top:4px}
+.rc dl{margin:0;padding:6px 16px 12px}
+.rc dl div{display:flex;padding:9px 0;border-bottom:1px solid #F0F1F4;font-size:14px}
+.rc dl div:last-child{border:none}
+.rc dt{width:84px;color:var(--sub);flex:none}
+.rc dd{margin:0;font-weight:600;word-break:keep-all}
+.rc .foot{background:#F8F9FB;font-size:11.5px;color:var(--sub);padding:10px 16px;line-height:1.6}
+.steps{background:#fff;border-radius:14px;padding:12px 14px;margin:12px 0;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+.steps div{display:flex;gap:9px;font-size:13.5px;line-height:1.6;color:#344054;padding:5px 0}
+.steps span{flex:none;width:20px;height:20px;border-radius:50%;background:var(--navy);color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.steps p{margin:0}.steps b{color:#1F2430}
+.copied{text-align:center;font-size:13px;color:#12B76A;font-weight:600;margin-top:8px;min-height:18px}
+.notice{background:#FFF8E6;border:1px solid #F5D98B;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.6;color:#6B4E00;margin-bottom:10px}
+.login-card{text-align:center;padding:26px 18px}
+.login-card h2{margin:4px 0 8px;font-size:20px}
+.login-card p{font-size:14px;line-height:1.7;color:#475467;margin:0 0 16px}
+.flow{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin:0 0 18px}
+.flow span{background:#F3F6FC;color:var(--navy);font-size:12.5px;font-weight:700;border-radius:999px;padding:5px 10px}
+.small{font-size:12px;color:var(--sub);line-height:1.6;margin-top:12px}
+.foot-info{font-size:11.5px;color:#98A2B3;text-align:center;margin:14px 0 0;line-height:1.6}
+.modal{position:fixed;inset:0;background:rgba(16,24,40,.45);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:#fff;width:100%;max-width:560px;border-radius:18px 18px 0 0;padding:14px}
+#postWrap{height:470px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+#busy{position:fixed;inset:0;background:rgba(255,255,255,.6);z-index:70;display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;font-size:14px;color:#344054}
+.spin{width:34px;height:34px;border:3px solid #D5DBE8;border-top-color:var(--navy);border-radius:50%;animation:sp .8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+/* 회사 CI 줄 */
+.ci{background:#fff;border-bottom:1px solid #E7EAEF}
+.ci .cin{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 14px}
+.ci img{height:34px;width:auto;display:block}
+.ci .cert{margin-left:auto;font-size:11.5px;color:#4B5563;font-weight:600;text-align:right;line-height:1.35}
+.ci .cert b{display:block;color:#A50034;font-weight:700}
+.whobar{display:flex;align-items:center;gap:8px;background:#E8F8EE;border-radius:10px;padding:9px 12px;font-size:13px;color:#3F3A12;margin-bottom:10px}
+.whobar b{font-weight:700}
+.whobar button{margin-left:auto;border:none;background:none;color:#667085;font-size:12.5px;text-decoration:underline;cursor:pointer;padding:0;white-space:nowrap}
+.demo{background:#FFF7E6;color:#8A5A00;text-align:center;font-size:12px;padding:6px}
+.stepper{display:flex;align-items:center;gap:8px}
+.stepper button{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-weight:700;color:var(--navy);cursor:pointer}
+.stepper input{width:70px;text-align:center}
+.place{background:#F8F9FB;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.55;margin-top:8px}
+.place small{display:block;color:var(--sub);font-size:12px}
+</style>
+
+</head>
+<body>
+<div id="demoBar" class="demo hide">데모 화면입니다 — 실제로 신청되지 않습니다</div>
+<div class="ci"><div class="cin">
+  <a href="https://blog.naver.com/air-design" target="_top"><img src="../assets/logo.png" alt="(주)에이디이앤씨"></a>
+  <div class="cert"><b>LG전자</b>시스템에어컨 인증점</div>
+</div></div>
+<header><div class="hin">
+  <div><small>시스템에어컨 · 환기 설치</small><h1>견적 문의</h1></div>
+  <a class="blog" href="https://blog.naver.com/air-design" target="_top">블로그</a>
+</div></header>
+
+<main>
+  <div class="whobar hide" id="whoBar"><span>네이버 로그인</span><b id="whoName"></b><button onclick="naverLogin(true)">다른 계정으로</button></div>
+
+  <!-- 로그인 -->
+  <section id="sLogin" class="hide">
+    <div class="card login-card">
+      <div class="ico" style="background:#F3F6FC"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#243A70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></div>
+      <h2>설치 견적 문의</h2>
+      <p>현장 정보를 한 번에 남겨 주시면<br>담당자가 네이버 톡톡으로 빠르게 상담해 드립니다.</p>
+      <div class="flow"><span>① 네이버 로그인</span><span>② 신청서 작성 (약 1분)</span><span>③ 네이버 톡톡으로 상담</span></div>
+      <button class="nv" onclick="naverLogin()"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M15.6 12.8 8.1 2H2v20h6.4V11.2L15.9 22H22V2h-6.4z"/></svg>네이버로 시작하기</button>
+      <div class="err" id="loginErr"></div>
+      <div class="small">네이버 로그인은 장난 신청을 막고 상담 기록을 이어 가기 위한 것입니다.<br>이름·휴대폰 번호는 신청서에 미리 채워 드리는 데만 쓰이며, 직접 고치실 수 있습니다.</div>
+    </div>
+  </section>
+
+  <!-- 신청서 -->
+  <section id="sForm" class="hide">
+    <div class="notice hide" id="openNote"></div>
+    <div class="card">
+      <div class="lbl"><span class="num">1</span>연락받으실 분</div>
+      <div class="f"><label>이름<em>*</em></label><input class="in" id="name" maxlength="20" autocomplete="name"></div>
+      <div class="f"><label>휴대폰 번호<em>*</em><small>상담·실측 일정 안내에만 사용합니다</small></label><input class="in" id="phone" inputmode="numeric" maxlength="13" placeholder="010-0000-0000" autocomplete="tel"></div>
+    </div>
+
+    <div class="card">
+      <div class="lbl"><span class="num">2</span>현장 지역</div>
+      <div class="row"><input class="in" id="placeIn" readonly placeholder="아파트·건물 이름으로 찾기" onclick="openPost()"><button type="button" class="btn2" onclick="openPost()">지역 찾기</button></div>
+      <div class="place hide" id="placeView"></div>
+      <div class="f"><label>건물·아파트 이름<small>단독주택이면 비워 두셔도 됩니다</small></label><input class="in" id="bname" maxlength="60" placeholder="예: ○○아파트"></div>
+      <div class="hint">동·호수는 받지 않습니다. 실측 방문이 정해지면 그때 여쭙겠습니다.</div>
+    </div>
+
+    <div class="card">
+      <div class="lbl"><span class="num">3</span>현장 정보</div>
+      <div class="f"><label>건물 유형<em>*</em></label><div class="chips" id="btype"></div></div>
+      <div class="f"><label>시공 구분<em>*</em></label><div class="chips" id="ctype"></div></div>
+      <div class="f"><label>전용면적<small>선택 · 평 기준</small></label><div class="row" style="align-items:center"><input class="in" id="area" inputmode="decimal" maxlength="6" placeholder="예: 34" style="max-width:120px"><span style="flex:none;font-size:14px;color:var(--sub)">평 (모르시면 비워 두세요)</span></div></div>
+    </div>
+
+    <div class="card">
+      <div class="lbl"><span class="num">4</span>설치 공간과 대수<em style="font-style:normal;color:var(--wine)">*</em></div>
+      <div class="chips" id="spaces"></div>
+      <div class="f hide" id="spaceEtcBox"><input class="in" id="spaceEtc" maxlength="60" placeholder="기타 공간을 적어 주세요 (예: 드레스룸)"></div>
+      <div class="f"><label>설치 대수</label>
+        <div class="stepper"><button type="button" onclick="bump(-1)" aria-label="한 대 빼기">−</button><input class="in" id="units" inputmode="numeric" maxlength="2" value="0"><span style="font-size:14px">대</span><button type="button" onclick="bump(1)" aria-label="한 대 더하기">+</button></div>
+        <div class="hint">고른 공간 수만큼 자동으로 채워집니다. 거실 2대처럼 다르면 직접 고쳐 주세요.</div></div>
+    </div>
+
+    <div class="card">
+      <div class="lbl"><span class="num">5</span>추가 정보<small>선택</small></div>
+      <div class="f"><label>원하는 제품<small>여러 개 선택 가능</small></label><div class="chips" id="products"></div></div>
+      <div class="f"><label>희망 설치 시기</label><div class="chips" id="time"></div></div>
+      <div class="f"><label>요청사항</label><textarea class="in" id="memo" maxlength="1000" placeholder="예: 천장 철거 예정이에요 / 기존 벽걸이 2대 철거 필요"></textarea></div>
+    </div>
+
+    <div class="card">
+      <div class="lbl"><span class="num">6</span>현장 사진·도면<small>선택 · 최대 3장</small></div>
+      <div class="photos" id="photos"></div>
+      <input type="file" id="file" accept="image/*" multiple class="hide">
+      <div class="hint"><b>사진이 있으면 견적이 빨라집니다.</b> 평면도, 거실·방 천장, 실외기 놓을 곳 등을 올려 주세요.<br>얼굴·개인 서류·동호수가 나오지 않게 찍어 주세요.</div>
+    </div>
+
+    <div class="card">
+      <div class="consent"><b>[개인정보 수집·이용 동의 (필수)]</b><br>
+      · 수집 항목: 이름, 휴대폰 번호, 현장 지역(시·구·동, 건물명), 현장 정보, 첨부 사진(선택), 네이버 회원 식별값(암호화), 네이버 톡톡 대화 식별값(톡톡 연결 시), 신청 일시<br>
+      · 이용 목적: 설치 견적 상담, 실측 일정 안내(네이버 톡톡), 부정 신청 방지<br>
+      · 보유 기간: 상담 종료 후 1년 보관 후 파기 (계약 시 계약 관련 법령에 따름)<br>
+      · 상담은 네이버 톡톡으로 진행합니다.<br>
+      · 동의하지 않으실 수 있으나, 이 경우 온라인 견적 신청이 어렵습니다.</div>
+      <label class="agree"><input type="checkbox" id="agree">위 내용에 동의합니다</label>
+    </div>
+    <input class="trap" id="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="go" onclick="submitForm()">견적 신청하기</button>
+    <div class="err" id="formErr"></div>
+  </section>
+
+  <!-- 신청 완료 -->
+  <section id="sDone" class="hide">
+    <div class="center" style="padding:6px 6px 12px">
+      <div class="ico" style="background:#ECFDF3"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#12B76A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>견적 신청이 완료되었습니다</h2>
+      <p>아래 <b>[네이버 톡톡으로 상담 이어가기]</b>를 눌러 주세요.<br>담당자가 신청 내용을 보고 톡톡으로 연락드립니다.</p>
+    </div>
+    <div class="notice hide" id="offHours">지금은 영업시간(평일 09:00~17:00)이 아닙니다. 다음 영업일에 순서대로 연락드리겠습니다.</div>
+    <div class="rc">
+      <div class="top"><small>견적번호</small><div class="no" id="rNo"></div></div>
+      <dl>
+        <div><dt>신청 일시</dt><dd id="rAt"></dd></div>
+        <div><dt>이름</dt><dd id="rName"></dd></div>
+        <div><dt>휴대폰</dt><dd id="rPhone"></dd></div>
+        <div><dt>현장</dt><dd id="rPlace"></dd></div>
+        <div><dt>내용</dt><dd id="rSum"></dd></div>
+      </dl>
+      <div class="foot">개인정보 보호를 위해 일부 정보는 가려서 표시합니다.</div>
+    </div>
+    <div class="steps">
+      <div><span>1</span><p>초록 버튼을 누르면 네이버 톡톡이 열리고 <b>견적번호가 담당자에게 자동으로 전달</b>됩니다.</p></div>
+      <div><span>2</span><p>톡톡에 「접수 확인」 안내가 오면 끝입니다. 실측 일정도 <b>톡톡으로 알려 드립니다.</b><br><small style="color:var(--sub);font-size:12.5px">안내가 안 오면 입력창을 길게 눌러 붙여넣기(견적번호 자동 복사됨) 후 보내 주세요.</small></p></div>
+    </div>
+    <a class="nv" href="#" onclick="return openTalk(true)"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 3C6.5 3 2 6.6 2 11c0 2.5 1.4 4.7 3.7 6.2L5 21l4.3-2.4c.9.2 1.8.3 2.7.3 5.5 0 10-3.6 10-8s-4.5-8-10-8z"/></svg>네이버 톡톡으로 상담 이어가기</a>
+    <div class="copied" id="copied"></div>
+  </section>
+
+  <p class="foot-info">(주)에이디이앤씨 · LG전자 시스템에어컨 인증점<br>견적 상담은 네이버 톡톡으로 진행됩니다.</p>
+</main>
+
+<div id="mPost" class="modal hide" onclick="if(event.target===this)closePost()">
+  <div class="sheet">
+    <div style="display:flex;align-items:center;margin-bottom:10px"><b style="flex:1;font-size:16px">지역 찾기</b><button class="btn2" onclick="closePost()">닫기</button></div>
+    <div id="postWrap"></div>
+  </div>
+</div>
+<div id="busy" class="hide"><div class="spin"></div><div id="busyMsg"></div></div>
+
+<script src="https://t1.kakaocdn.net/mapjsapi/bundle/postcode/prod/postcode.v2.js"></script>
+<script>
+/* ═════════ 설정 ═════════ */
+const CONFIG = {
+  API_URL: 'https://script.google.com/macros/s/AKfycbzw9s5BuFBlr0BNDZ_ksivJure4V3iRY3bwqDEehn66iRNnnfN3IpyLZ87ZU9RHMrj7/exec',
+  NAVER_CLIENT_ID: 'NAVER_CLIENT_ID',            // ← 네이버 개발자센터 Client ID (공개돼도 되는 값)
+  REDIRECT: 'https://airdesign78.github.io/ade/est/',
+  TALK: 'https://talk.naver.com/w5z0db',
+};
+const OPTIONS = {
+  btype: ['아파트','단독주택','상가','사무실','기타'],
+  ctype: ['신축·인테리어 중','기존 교체','추가 설치'],
+  spaces: ['거실','안방','방1','방2','방3','방4','주방','알파룸','사무공간','매장','기타'],
+  products: ['시스템에어컨','스탠드','벽걸이','환기(ERV)','잘 모르겠음'],
+  time: ['1개월 내','3개월 내','미정'],
+};
+const MULTI = ['spaces','products'];
+/* ════════════════════════ */
+
+const DEMO = /[?&]demo/.test(location.search);
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const S = { place:null, photos:[], no:'', talk:'', unitsTouched:false };
+
+function show(id){
+  ['sLogin','sForm','sDone'].forEach(x => $('#'+x).classList.toggle('hide', x !== id));
+  const v = readSession();
+  $('#whoBar').classList.toggle('hide', id === 'sLogin' || !v);
+  $('#whoName').textContent = v && v.who ? v.who : '완료';
+  window.scrollTo(0, 0);
+}
+function busy(on, msg){ $('#busy').classList.toggle('hide', !on); $('#busyMsg').textContent = msg || ''; }
+
+/* ───── 네이버 로그인 ───── */
+function naverLogin(other){
+  if (DEMO) { saveSession('demo', 'ab****@naver.com', { name:'홍길동', phone:'01012345678' }); afterLogin({}); return; }
+  const state = Array.from(crypto.getRandomValues(new Uint8Array(16)), b => b.toString(16).padStart(2,'0')).join('');
+  sessionStorage.setItem('est_state', state);
+  location.href = 'https://nid.naver.com/oauth2.0/authorize?response_type=code' +
+    '&client_id=' + encodeURIComponent(CONFIG.NAVER_CLIENT_ID) +
+    '&redirect_uri=' + encodeURIComponent(CONFIG.REDIRECT) +
+    '&state=' + state + (other === true ? '&auth_type=reauthenticate' : '');
+}
+function saveSession(s, who, prefill, open){ sessionStorage.setItem('est_sess', JSON.stringify({ s, who: who || '', prefill: prefill || {}, open: open || null, exp: Date.now() + 5.5 * 3600000 })); }
+function readSession(){
+  try { const v = JSON.parse(sessionStorage.getItem('est_sess') || 'null'); return v && v.exp > Date.now() ? v : null; } catch(e) { return null; }
+}
+function getSession(){ const v = readSession(); return v ? v.s : null; }
+function afterLogin(){
+  const v = readSession() || {}; const p = v.prefill || {};
+  if (p.name && !$('#name').value) $('#name').value = p.name;
+  if (p.phone && !$('#phone').value) { $('#phone').value = p.phone; $('#phone').dispatchEvent(new Event('input')); }
+  const o = v.open;
+  if (o) {
+    $('#openNote').innerHTML = `진행 중인 견적 문의 <b>${esc(o.no)}</b>가 있습니다. 이어서 상담하시려면 <a href="${esc(o.talk || CONFIG.TALK)}" style="color:#6B4E00;font-weight:700">네이버 톡톡</a>을 눌러 주세요. 다른 현장이면 아래에 새로 신청하시면 됩니다.`;
+    $('#openNote').classList.remove('hide');
+  }
+  show('sForm');
+}
+async function api(payload){
+  if (DEMO) return demoApi(payload);
+  const res = await fetch(CONFIG.API_URL, { method:'POST', body: JSON.stringify(payload) });
+  return res.json();
+}
+async function boot(){
+  const q = new URLSearchParams(location.search);
+  if (DEMO) $('#demoBar').classList.remove('hide');
+  if (q.get('error')) { history.replaceState(null, '', location.pathname); show('sLogin'); $('#loginErr').textContent = '네이버 로그인이 취소되었습니다. 다시 시도해 주세요.'; return; }
+  const code = q.get('code');
+  if (code) {
+    history.replaceState(null, '', location.pathname);
+    if (q.get('state') !== sessionStorage.getItem('est_state')) { show('sLogin'); $('#loginErr').textContent = '로그인 확인에 실패했습니다. 다시 시도해 주세요.'; return; }
+    sessionStorage.removeItem('est_state');
+    busy(true, '로그인 확인 중…');
+    try {
+      const r = await api({ action:'nvLogin', kind:'est', code, state: q.get('state') });
+      if (!r.ok) { show('sLogin'); $('#loginErr').textContent = r.error || '로그인에 실패했습니다.'; return; }
+      saveSession(r.session, r.who, r.prefill, r.open); afterLogin();
+    } catch(e) { show('sLogin'); $('#loginErr').textContent = '연결에 실패했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.'; }
+    finally { busy(false); }
+    return;
+  }
+  if (getSession()) afterLogin(); else show('sLogin');
+}
+
+/* ───── 신청서 ───── */
+Object.keys(OPTIONS).forEach(k => {
+  $('#' + k).innerHTML = OPTIONS[k].map(v => `<button type="button" class="chip" data-v="${esc(v)}">${esc(v)}</button>`).join('');
+  $('#' + k).addEventListener('click', e => {
+    const b = e.target.closest('.chip'); if (!b) return;
+    if (MULTI.includes(k)) {
+      if (k === 'products' && b.dataset.v === '잘 모르겠음') $('#products').querySelectorAll('.chip').forEach(c => { if (c !== b) c.classList.remove('on'); });
+      else if (k === 'products') $('#products [data-v="잘 모르겠음"]').classList.remove('on');
+      b.classList.toggle('on');
+    } else { const was = b.classList.contains('on'); $('#' + k).querySelectorAll('.chip').forEach(c => c.classList.remove('on')); if (!was) b.classList.add('on'); }
+    if (k === 'spaces') {
+      $('#spaceEtcBox').classList.toggle('hide', !picked('spaces').includes('기타'));
+      if (!S.unitsTouched) $('#units').value = picked('spaces').length;
+    }
+  });
+});
+const picked = k => Array.from($('#' + k).querySelectorAll('.chip.on')).map(b => b.dataset.v);
+function bump(d){ S.unitsTouched = true; $('#units').value = Math.max(0, Math.min(99, (parseInt($('#units').value, 10) || 0) + d)); }
+$('#units').addEventListener('input', e => { S.unitsTouched = true; e.target.value = e.target.value.replace(/\D/g, '').slice(0, 2); });
+$('#area').addEventListener('input', e => { e.target.value = e.target.value.replace(/[^\d.]/g, '').slice(0, 6); });
+$('#phone').addEventListener('input', e => {
+  const d = e.target.value.replace(/\D/g, '').slice(0, 11);
+  e.target.value = d.length < 4 ? d : d.length < 8 ? d.slice(0,3) + '-' + d.slice(3) : d.slice(0,3) + '-' + d.slice(3, d.length - 4) + '-' + d.slice(-4);
+});
+
+/* 지역 찾기: 시·구·동과 건물명만 저장 (번지·동호수 저장 안 함) */
+function openPost(){
+  $('#mPost').classList.remove('hide');
+  const wrap = $('#postWrap'); wrap.innerHTML = '';
+  new daum.Postcode({
+    oncomplete: d => {
+      S.place = { sido: d.sido || '', sigungu: d.sigungu || '', dong: d.bname || d.bname1 || '' };
+      if (d.buildingName && !$('#bname').value) $('#bname').value = d.buildingName;
+      $('#placeIn').value = [S.place.sido, S.place.sigungu, S.place.dong].filter(Boolean).join(' ');
+      closePost();
+      if ((d.apartment === 'Y' || /아파트/.test(d.buildingName || '')) && !picked('btype').length) $('#btype [data-v="아파트"]').classList.add('on');
+    },
+    width: '100%', height: '100%',
+  }).embed(wrap, { autoClose: false });
+}
+function closePost(){ $('#mPost').classList.add('hide'); }
+
+/* 사진: 휴대폰에서 줄여서 올림 */
+function drawPhotos(){
+  $('#photos').innerHTML = S.photos.map((p, i) => `<div class="ph"><img src="${p}" alt="사진 ${i+1}"><button type="button" class="x" onclick="delPhoto(${i})" aria-label="사진 삭제">✕</button></div>`).join('') +
+    (S.photos.length < 3 ? `<div class="ph" onclick="$('#file').click()"><span style="font-size:20px">＋</span><span>사진 추가</span></div>` : '');
+}
+function delPhoto(i){ S.photos.splice(i, 1); drawPhotos(); }
+$('#file').addEventListener('change', async e => {
+  const files = Array.from(e.target.files || []).slice(0, 3 - S.photos.length);
+  e.target.value = '';
+  if (!files.length) return;
+  busy(true, '사진을 줄이는 중…');
+  for (const f of files) { try { S.photos.push(await shrink(f)); } catch (err) { alertErr('사진을 불러오지 못했습니다. 다른 사진을 선택해 주세요.'); } }
+  busy(false); drawPhotos();
+});
+function loadImg(file){
+  return new Promise((ok, no) => {
+    const url = URL.createObjectURL(file); const img = new Image();
+    img.onload = () => { URL.revokeObjectURL(url); ok(img); };
+    img.onerror = () => { URL.revokeObjectURL(url); no(new Error('img')); };
+    img.src = url;
+  });
+}
+async function shrink(file){
+  const img = await loadImg(file);
+  const enc = (max, q) => {
+    const s = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas');
+    c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+    const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', q);
+  };
+  let d = enc(1600, 0.72);
+  if (d.length > 560000) d = enc(1280, 0.62);
+  if (d.length > 900000) d = enc(1024, 0.55);
+  return d;
+}
+drawPhotos();
+
+function alertErr(m){ $('#formErr').textContent = m; }
+
+async function submitForm(){
+  alertErr('');
+  const p = S.place || {};
+  const form = {
+    name: $('#name').value.trim(), phone: $('#phone').value.trim(),
+    sido: p.sido || '', sigungu: p.sigungu || '', dong: p.dong || '', bname: $('#bname').value.trim(),
+    btype: picked('btype')[0] || '', ctype: picked('ctype')[0] || '', area: $('#area').value.trim(),
+    spaces: picked('spaces'), spaceEtc: $('#spaceEtc').value.trim(), units: parseInt($('#units').value, 10) || 0,
+    products: picked('products'), time: picked('time')[0] || '', memo: $('#memo').value.trim(),
+    agree: $('#agree').checked,
+  };
+  if (!form.name) return alertErr('이름을 입력해 주세요.');
+  if (!/^01\d{8,9}$/.test(form.phone.replace(/\D/g, ''))) return alertErr('휴대폰 번호를 다시 확인해 주세요.');
+  if (!form.sido) return alertErr('[지역 찾기]로 현장 지역을 선택해 주세요.');
+  if (!form.btype) return alertErr('건물 유형을 선택해 주세요.');
+  if (!form.ctype) return alertErr('시공 구분을 선택해 주세요.');
+  if (!form.spaces.length) return alertErr('설치할 공간을 하나 이상 선택해 주세요.');
+  if (!form.units) return alertErr('설치 대수를 입력해 주세요.');
+  if (!form.agree) return alertErr('개인정보 수집·이용에 동의해 주세요.');
+  const session = getSession();
+  if (!session) { show('sLogin'); $('#loginErr').textContent = '로그인 시간이 지났습니다. 다시 로그인해 주세요.'; return; }
+  busy(true, '신청하는 중… 사진이 있으면 조금 걸릴 수 있습니다');
+  try {
+    const r = await api({ action:'estSubmit', session, form, photos: S.photos, website: $('#website').value });
+    if (r.ok) return showDone(r);
+    if (/로그인 시간/.test(r.error || '')) { sessionStorage.removeItem('est_sess'); show('sLogin'); $('#loginErr').textContent = r.error; return; }
+    alertErr(r.error || '신청에 실패했습니다. 잠시 후 다시 시도해 주세요.');
+  } catch(e) {
+    alertErr('연결에 실패했습니다. 인터넷 연결을 확인하고 다시 시도해 주세요.');
+  } finally { busy(false); }
+}
+
+/* ───── 신청 완료 ───── */
+function showDone(r){
+  const c = r.receipt; S.no = c.no; S.talk = r.talk || '';
+  $('#rNo').textContent = c.no; $('#rAt').textContent = c.at; $('#rName').textContent = c.name;
+  $('#rPhone').textContent = c.phone; $('#rPlace').textContent = c.place; $('#rSum').textContent = c.summary;
+  $('#offHours').classList.toggle('hide', !r.offHours);
+  show('sDone');
+}
+async function copyText(t){
+  try { await navigator.clipboard.writeText(t); return true; } catch(e) {
+    const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch(_) {}
+    ta.remove(); return ok;
+  }
+}
+function openTalk(withNo){
+  const url = withNo && S.no ? (S.talk || CONFIG.TALK + '?from=' + encodeURIComponent(S.no)) : CONFIG.TALK;
+  if (!withNo || !S.no) { location.href = url; return false; }
+  copyText(`견적번호 ${S.no} 문의드립니다`).then(ok => {
+    $('#copied').textContent = ok ? '✓ 견적번호 복사됨 (안내가 안 오면 붙여넣어 보내 주세요)' : `안내가 안 오면 「${S.no}」를 입력해 주세요`;
+    setTimeout(() => { location.href = url; }, 500);
+  });
+  return false;
+}
+
+/* ───── 데모 (?demo=1) ───── */
+async function demoApi(p){
+  await new Promise(r => setTimeout(r, 400));
+  if (p.action === 'estSubmit') {
+    const n = p.form.name;
+    return { ok:true, offHours:false, talk: CONFIG.TALK + '?from=EST-261203-001',
+      receipt:{ no:'EST-261203-001', at:'2026.12.03 11:20', name: n.length > 2 ? n[0] + '*'.repeat(n.length - 2) + n.slice(-1) : n[0] + '*',
+        phone:'***-****-' + p.form.phone.replace(/\D/g,'').slice(-4), place:[p.form.sigungu, p.form.bname || p.form.dong].filter(Boolean).join(' '),
+        summary:[p.form.btype, p.form.ctype, p.form.units + '대'].join(' · ') } };
+  }
+  return { ok:false, error:'데모' };
+}
+
+boot();
+</script>
+</body>
+</html>
